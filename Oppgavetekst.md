@@ -2,33 +2,33 @@ Welcome to the friendlybutterflie wiki!
 
 # 1    Folk
 I denne oppgaven skal dere skrive et verktøy for å vise data om Norges befolkning.  Oppgaven benytter seg av utvalg fra tre datasett:
-Befolkning Datasett nummer 104857: http://data.ssb.no/api/v0/dataset/104857?lang=no
-Sysselsatte Datasett nummer 100145:http://data.ssb.no/api/v0/dataset/100145?lang=no
-Utdanning Datasett nummer 85432:http://data.ssb.no/api/v0/dataset/85432?lang=no
+* Befolkning Datasett nummer 104857: http://data.ssb.no/api/v0/dataset/104857?lang=no
+* Sysselsatte Datasett nummer 100145:http://data.ssb.no/api/v0/dataset/100145?lang=no
+* Utdanning Datasett nummer 85432:http://data.ssb.no/api/v0/dataset/85432?lang=no
 
 I oppgaven skal vi benytte modifiserte kopier av disse tre datasettene. Hver av filene kan lastes ned fra
-Beskrivelser http://wildboy.uib.no/~tpe056/folk/
-Befolkning http://wildboy.uib.no/~tpe056/folk/104857.json
-Sysselsatte http://wildboy.uib.no/~tpe056/folk/100145.json
-Utdanning http://wildboy.uib.no/~tpe056/folk/85432.json
+* Beskrivelser http://wildboy.uib.no/~tpe056/folk/
+* Befolkning http://wildboy.uib.no/~tpe056/folk/104857.json
+* Sysselsatte http://wildboy.uib.no/~tpe056/folk/100145.json
+* Utdanning http://wildboy.uib.no/~tpe056/folk/85432.json
 
 Dere skal forfatte ett enkelt HTML-dokument som består av tre hoveddeler: navigasjon, hovedinnhold, ogbunntekst.
 
 # 1.1    Hovedinnhold
 Hovedinnhold skal bestå av fire blokkelementer (f.eks.div-elementer), men bare nøyaktig ett av dem skal tilenhver tid være synlig. De tre andre skal skjules ved hjelp av CSS og å tilskriveklassertil elementene. De fireelementene skal inneholde henholdsvis:
 
-Introduksjon
+## Introduksjon
 Introduksjonsteksten skal bestå av tekst som beskriver produktet deres. Det skal også inneholdelenker til SSB-sine offisielle sider, og en notis om at dataene kan inneholde feil.
 
-Oversikt
+## Oversikt
 Oversikt skal vise alle kommunene med navn, kommunenummer, og siste måling av total befolkning(“Begge kjønn”).
 
-Detaljer 
+## Detaljer 
 Når dere viser detaljer skal dere i utgangspunktet vise ingen informasjon, men brukeren skal ha mulighet til å skrive inn et kommunenummer. Dersom brukeren skriver inn et riktig kommunenummer (altsået kommunenummer som dere har informasjon om) skal dere vise:
 * Kommunens navn, kommunenummer, siste målte befolkning, siste målte statistikk for sysselsetingog høyere utdanning (antall og prosent).
 * Etter disse punktvise detaljene skal dere også vise historisk utvikling i form av tabeller/lister forbefolkning, sysselsetting og utdanning.  I disse tabellene/listene kan dere velge selv om dere viserall data dere har, eller bare data for de årene som forekommer i alle datasettene.  Altså, dere kanbegrense årene dere viser data for til de årene som forekommer i alle tre datasett.
 
-Sammenligning
+## Sammenligning
 Som i detaljer skal dere i utgangspunktet ikke vise noen informasjon her, men brukeren skal kunne skrive inn to gyldige kommunenummer.  Når brukeren skriver inn dette, skal dere vise historiskdata for utvikling av sysselsetting for kjønnskategoriene “Menn” og “Kvinner” i begge kommunene. Forhvert år og for hver kjønnskategori, skal dere markere hvilken av kommunene som har høyest vekst iprosentpoeng.
 
 # 1.2    Navigasjon og bunntekst
